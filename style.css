@@ -1,0 +1,27 @@
+table,
+tr,
+th,
+td {
+  border: 2px solid black;
+  border-radius: 5px;
+  padding: 10px;
+  text-align: center;
+  align-content: center;
+  background-color:rgb(238, 165, 238) ;
+  margin: 50px;
+}
+h1 {
+  text-align: center;
+  color: white;
+  margin: 50px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+}
+th{
+background-image: linear-gradient(lavender,pink,purple);
+}
+*{
+    background-color:rgb(65, 36, 65);
+}
